@@ -6,11 +6,8 @@
 
     <title data-localize="title">WebPhone</title>
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/0.6.0/css/bulma.min.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/bulma.override.css">
-
-    <script defer src="./node_modules/jquery-localize/dist/jquery.localize.min.js"></script>
+    
+    <link rel="stylesheet" href="dist/css/app.min.css">
 
   </head>
   <body>
@@ -131,18 +128,18 @@
                         <span class="icon">
                             <i class="fa fa-microphone-slash"></i>
                         </span>
-                        <span>Mudo</span>
+                        <span data-localize="mute">Mute</span>
                     </a>
 
                     <a id="btnHold" class="button is-primary is-outlined">
                         <span class="icon is-small">
                             <i class="fa fa-stop"></i>
                         </span>
-                        <span>Espera</span>
+                        <span data-localize="hold">Hold</span>
                     </a>
 
                     <a id="btnStopCall" class="button is-danger is-right">
-                        <span>Desligar</span>
+                        <span data-localize="cancel">Cancel</span>
                         <span class="icon is-small">
                             <i class="fa fa-close"></i>
                         </span>
@@ -180,16 +177,8 @@
         </ul>
     </div>
     
-    <script src="/node_modules/jquery/dist/jquery.min.js"></script>
-    <script src="/node_modules/sip.js/dist/sip-0.8.3.js"></script>
-    <script src="/node_modules/wolfy87-eventemitter/EventEmitter.min.js"></script>
-    <!-- <script src="/node_modules/sip.js/dist/sip-0.8.3.min.js"></script> -->
-    <script src="/app/utils/dtmf.js"></script>
-    <script src="/app/utils/waveform.js"></script>
+    <script src="dist/js/contrib.bundle.js"></script>
 
-    <script src="/app/CallController.js"></script>
-    <script src="/app/DialPage.js"></script>
-    <script src="/app/ConfigPage.js"></script>
-    <script src="/app/app.js"></script>
+    <script src="dist/js/main.min.js"></script>
   </body>
 </html>
